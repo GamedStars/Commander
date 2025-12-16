@@ -1,7 +1,7 @@
-import './App.css';
+import './MainMenu.css';
 import { useState } from 'react';
 
-function App() {
+function MainMenu() {
 
     const [card, setCard] = useState(null);
 
@@ -24,8 +24,14 @@ async function Card(set, id, setter) {
     console.log(returnedJSON.image_uris.png);
 
     setter(returnedJSON.image_uris.png);
+
+    const xx = 'http://localhost:4000/api';
+    const ss = await fetch(xx, {
+        method: "GET",
+    });
+    console.log(await ss.json());
 }
 
 
 
-export default App;
+export default MainMenu;
