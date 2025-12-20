@@ -20,5 +20,6 @@
     "build": "cd frontend && react-scripts build",
     "test": "cd frontend/test && react-scripts test",
     "eject": "cd frontend && react-scripts eject"
-  }
+  },
+  "license" : "MIT" 
 }
