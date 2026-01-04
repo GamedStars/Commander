@@ -8,7 +8,19 @@ function MainMenu() {
     Card("wot",55, setCard);
 
     return (
-        <img src={card} className="App-logo" alt="logo" />
+        <div className="mainScreen">
+            <div className="rightPane"></div>
+            <div className="middlePane">
+                <div className="battlefieldContainer">
+                </div>
+                <div className="handContainer">
+                    <img className="handCard" src={card} alt="logo" />
+                    {/* <img className="handCard" src={card} alt="logo" /> */}
+                </div>
+            </div>
+            <div className="leftPane"></div>
+
+        </div>
     );
 }
 
