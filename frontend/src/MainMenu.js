@@ -7,6 +7,12 @@ function MainMenu() {
 
     Card("wot",55, setCard);
 
+    const rows = [];
+    let numrows = 30;
+    for (let i = 0; i < numrows; i++) {
+        rows.push(<img className="handCard" src={card} alt="logo" />);
+    }
+
     return (
         <div className="mainScreen">
             <div className="rightPane"></div>
@@ -14,8 +20,7 @@ function MainMenu() {
                 <div className="battlefieldContainer">
                 </div>
                 <div className="handContainer">
-                    <img className="handCard" src={card} alt="logo" />
-                    {/* <img className="handCard" src={card} alt="logo" /> */}
+                        {rows}
                 </div>
             </div>
             <div className="leftPane"></div>
