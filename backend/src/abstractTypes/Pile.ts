@@ -27,7 +27,7 @@ export default abstract class Pile {
     }
 
     //EFFECTS: returns a json of the pile list.
-    protected listPileList() : object {
+    public getPileList() : Card[] {
         return this.pileList;
     }
 

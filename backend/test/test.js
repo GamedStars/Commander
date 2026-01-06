@@ -13,23 +13,16 @@ describe("Testing the MTGDeck", function () {
             card1 = new MTGCard("ltr", "313");
             card2 = new MTGCard("wot","55");
         });
-        it("MTGDeck initialize with empty", function () {
+        it("Initializing using a decklist", function () {
             try {
-                let deck = new MTGDeck([]);
+                let deck = new MTGDeck("legolas1");
             } catch {
-                assert.fail("Should not have thrown an error");
-            }
-        });
-        it("MTGDeck initialize with one", function () {
-            try {
-                let deck = new MTGDeck([card1]);
-            } catch {
-                assert.fail("Should not have thrown an error");
+                assert.fail("Should not have thrown as error");
             }
         });
         it("Adding/Removing a single card", function () {
             try {
-                let deck = new MTGDeck([]);
+                let deck = new MTGDeck();
                 deck.addCard(card1);
                 let result = deck.toJson();
                 assert.equal(result.length, 1);
@@ -43,7 +36,7 @@ describe("Testing the MTGDeck", function () {
         it("Removing a non-existent card does nothing", function () {
             try {
 
-                let deck = new MTGDeck([]);
+                let deck = new MTGDeck();
                 deck.removeCard(card1);
                 let result = deck.toJson();
                 assert.equal(result.length, 0);
