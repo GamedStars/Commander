@@ -1,17 +1,11 @@
 import './MainMenu.css';
-import { useState } from 'react';
+import Card from './Components/Card';
 
 function MainMenu() {
-
-    const [card, setCard] = useState(null);
-
-    Card("wot",55, setCard);
-
-    const rows = [];
+    
     let numrows = 30;
-    for (let i = 0; i < numrows; i++) {
-        rows.push(<img className="handCard" src={card} alt="logo" />);
-    }
+    const rows = Array(numrows);
+    rows.fill(0)
 
     return (
         <div className="mainScreen">
@@ -20,7 +14,9 @@ function MainMenu() {
                 <div className="battlefieldContainer">
                 </div>
                 <div className="handContainer">
-                        {rows}
+                        {rows.map((element,index)=>{
+                            return <Card key={index} set={"wot"} id={"55"}></Card> 
+                        })}
                 </div>
             </div>
             <div className="leftPane"></div>
@@ -28,27 +24,6 @@ function MainMenu() {
         </div>
     );
 }
-
-
-async function Card(set, id, setter) {
-
-    console.log(set, id);
-    const url = "https://api.scryfall.com/cards/" + set + "/" + id;
-
-    const response = await fetch(url);
-    const returnedJSON = await response.json();
-
-    console.log(returnedJSON.image_uris.png);
-
-    setter(returnedJSON.image_uris.png);
-
-    const xx = 'http://localhost:4000/api';
-    const ss = await fetch(xx, {
-        method: "GET",
-    });
-    console.log(await ss.json());
-}
-
 
 
 export default MainMenu;
