@@ -9,12 +9,12 @@
 
 .handContainer {
     background-color: black;
-    grid-row: 2;
     contain: size;
-    overflow-y: hidden;
-    overflow-x: visible;
+    overflow-y: scroll;
+    overflow-x: scroll;
     display: flex;
     scrollbar-width: none;
+    scroll-behavior: smooth;
 }
 
 .rightPane {

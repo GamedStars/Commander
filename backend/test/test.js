@@ -15,8 +15,10 @@ describe("Testing the MTGDeck", function () {
         });
         it("Initializing using a decklist", function () {
             try {
-                let deck = new MTGDeck("legolas1");
-            } catch {
+                let deck = new MTGDeck();
+                deck.initialize("legolas1");
+            } catch (error) {
+                console.log(error);
                 assert.fail("Should not have thrown as error");
             }
         });

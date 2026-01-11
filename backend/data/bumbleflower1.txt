@@ -1,0 +1,96 @@
+1 Ms. Bumbleflower (BLC) 103 *F*
+1 Arcane Denial (SLD) 1545
+1 Arcane Signet (BLC) 127
+1 Arid Mesa (MH2) 475
+1 As Foretold (WOT) 14
+1 Bender's Waterskin (TLA) 255
+1 Benevolent Hydra (SLD) 1889 *F*
+1 Boseiju, Who Endures (NEO) 412
+1 Brainstorm (TLE) 155
+1 Branching Evolution (JMP) 29
+1 Breeding Pool (EOE) 251
+1 Bristly Bill, Spine Sower (POTJ) 157p
+1 Cavern of Souls (LCI) 269
+1 City of Brass (8ED) 322
+1 Command Tower (BLC) 130
+1 Copy Enchantment (WOT) 16
+1 Counterspell (STA) 15
+1 Crystalline Crawler (EOC) 133
+1 Cyclonic Rift (RVR) 40
+1 Dawn's Truce (BLB) 295
+1 Delighted Halfling (LTR) 158
+1 Dovin's Veto (WAR) 193
+1 Entish Restoration (LTR) 163
+1 Esper Sentinel (MH2) 328
+1 Exotic Orchard (PCA) 117
+1 Fangs of Kalonia (MH3) 153
+1 Final Showdown (OTJ) 11
+1 Flooded Strand (MH3) 220
+1 Flusterstorm (MH1) 255
+1 Force of Negation (2X2) 50
+1 Galadriel's Dismissal (LTC) 500
+1 Generous Gift (CMM) 26
+1 Gitaxian Probe (PLST) NPH-35
+1 Giver of Runes (MH1) 13
+1 Glacial Fortress (WHO) 285
+1 Grand Abolisher (BIG) 2
+1 Hallowed Fountain (UNF) 277
+1 Hardened Scales (WOT) 55
+1 Heroic Intervention (CMM) 295
+1 Hinterland Harbor (LCC) 336
+1 Incubation Druid (FIC) 309
+1 Innkeeper's Talent (PBLB) 180p
+1 Kami of Whispered Hopes (MOM) 196
+1 Loading Zone (PEOE) 196p
+1 Long River's Pull (BLB) 58
+1 Loran's Escape (BRO) 14
+1 Mana Confluence (EOS) 70
+1 Mana Drain (OTP) 67 *F*
+1 Marsh Flats (MH2) 248
+1 Misty Rainforest (MH2) 477
+1 Mithril Coat (LTR) 245
+1 Mother of Runes (SLD) 298
+1 Narset's Reversal (PLST) WAR-62
+1 Noble Hierarch (MM2) 151
+1 Ordeal of Nylea (CMR) 247
+1 Otawara, Soaring City (NEO) 414
+1 Ozolith, the Shattered Spire (MOM) 372
+1 Path to Exile (OTC) 85
+1 Permission Denied (REX) 17
+1 Polluted Delta (MH3) 356
+1 Ponder (SLD) 1783
+1 Prismatic Vista (SPG) 38
+1 Proft's Eidetic Memory (MKM) 67
+1 Reflecting Pool (J19) 8 *F*
+1 Reliquary Tower (SLD) 695 *F*
+1 Rhystic Study (WOT) 71
+1 Roaming Throne (PLCI) 258p
+1 Savannah (3ED) 285
+1 Scalding Tarn (MH2) 254
+1 Scythecat Cub (J25) 24
+1 Sensei's Divining Top (2X2) 314
+1 Slip Out the Back (SNC) 62
+1 Smothering Tithe (SLD) 7009 *F*
+2 Snow-Covered Forest (SLD) 329
+3 Snow-Covered Island (SLD) 326
+2 Snow-Covered Plains (SLD) 325
+1 Solidarity of Heroes (JOU) 141
+1 Strionic Resonator (LCC) 116
+1 Stroke of Midnight (TDC) 132
+1 Swiftfoot Boots (TLE) 317
+1 Swords to Plowshares (BLC) 109
+1 Sylvan Library (DMR) 441
+1 Teferi's Ageless Insight (M21) 294
+1 Temple Garden (GRN) 258
+1 The Earth Crystal (FIN) 342
+1 The Earth King (TLA) 344
+1 The Unagi of Kyoshi Island (TLA) 319
+1 Thought Vessel (BLC) 289
+1 Tropical Island (3ED) 288
+1 Tundra (3ED) 289
+1 Urdnan, Dromoka Warrior (J25) 34
+1 Verdant Catacombs (MH2) 260
+1 Visions of Dominance (MIC) 37
+1 Windswept Heath (MH3) 235
+1 Wizard Class (BLC) 112
+1 Wooded Foothills (MH3) 236

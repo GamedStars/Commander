@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import MTGDeck from "../backend/src/concreteTypes/decks/MTGDeck.ts";
 
 const API_VERSION = "1";
 const STATUS_CREATED = 201;
@@ -21,16 +22,28 @@ export default class Server {
     }
 
     createEndpoints() {
-        this.anEndpoint();
+        this.getDeckEndpoint();
     }
 
-    anEndpoint() {
-        this.express.get('/api', (req, res) => {
-            const data = {
-                message: "Hello from the API",
-                status: "success",
-            };
-            res.json(data);
+    getDeckEndpoint() {
+        this.express.get('/api/deck/:name', (req, res) => {
+            const name = req.params.name;
+            let status, result;
+
+            try {
+                const deck = new MTGDeck();
+                deck.initialize(name);
+                result = deck.toJson();
+                status = STATUS_OK;
+
+            } catch (err) {
+                result = {error: err.message}
+                status = STATUS_ERR;
+            }
+
+            res.json(result);
+            res.status(status);
+            res.set("APIVersion",API_VERSION);
         });
     }
 
