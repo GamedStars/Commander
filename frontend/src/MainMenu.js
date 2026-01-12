@@ -1,4 +1,5 @@
 import './MainMenu.css';
+import Card from './Components/Card';
 import { useState, useEffect } from 'react';
 
 
@@ -38,8 +39,10 @@ function MainMenu() {
             <div className="middlePane">
                 <div className="battlefieldContainer">
                 </div>
-                <div className="handContainer" id="myHand">
-                    {rows}
+                <div className="handContainer">
+                        {rows.map((element,index)=>{
+                            return <Card key={index} set={"wot"} id={"55"}></Card> 
+                        })}
                 </div>
             </div>
             <div className="leftPane">
@@ -59,21 +62,6 @@ async function populateDeck(result) {
         })
     }
     return tempRows;
-}
-
-async function getCardImage(card) {
-
-    const url = "https://api.scryfall.com/cards/" + card.set + "/" + card.id;
-
-    try {
-        const response = await fetch(url);
-        const returnedJSON = await response.json();
-        console.log(returnedJSON.image_uris);
-        return <img className="handCard" src={returnedJSON.image_uris.png} alt="logo" />;
-    } catch (error) {
-        console.log(error);
-    }
-    
 }
 
 export default MainMenu;
