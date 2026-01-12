@@ -1,0 +1,72 @@
+1 Legolas, Master Archer (LTR) 313
+1 Ancient Animus (DOM) 154
+1 Animist's Might (MAT) 20
+1 Asceticism (LTC) 233
+1 Atzocan Archer (XLN) 176
+1 Beast Within (DSC) 80
+1 Biogenic Upgrade (J25) 144
+1 Bite Down (J25) 636
+1 Blanchwood Armor (M19) 169
+1 Blessed Respite (MH2) 150
+1 Blighted Woodland (BFZ) 233
+1 Branching Evolution (MH3) 285
+1 Bristly Bill, Spine Sower (OTJ) 157
+1 Canopy Tactician (KHM) 378
+1 Colossal Majesty (CLU) 160
+1 Cosmic Hunger (MOM) 182
+1 Creeping Renaissance (C18) 137
+1 Crown of Skemfar (KHC) 13
+1 Dragon Sniper (TDM) 139
+1 Elvish Archdruid (FDN) 219
+1 Elvish Champion (DPA) 60
+1 Elvish Harbinger (PLST) DD1-4
+1 Elvish Mystic (M15) 173
+1 Exploration (DMR) 159
+1 Explore (OTC) 192
+1 Ezuri, Renegade Leader (DDU) 1 *F*
+1 Fangs of Kalonia (MH3) 153
+1 Force of Vigor (PLST) MH1-164
+29 Forest (PRM) 81876
+1 Gaea's Gift (PLST) BRO-182
+1 Greatbow Doyen (MOR) 125
+1 Halana, Kessig Ranger (CMR) 231
+1 Harmonize (DSC) 182
+1 Heroic Intervention (PAER) 109p
+1 Hydra's Growth (PLST) THB-172
+1 Immaculate Magistrate (GN3) 98
+1 Imperious Perfect (KHC) 64
+1 Indomitable Might (WOC) 127
+1 Inscription of Abundance (DSC) 186
+1 Khalni Ambush / Khalni Territory (ZNR) 192
+1 Legolas's Quick Reflexes (LTC) 493
+1 Llanowar Reborn (LCC) 341
+1 Mirkwood Channeler (LTR) 828
+1 Misty Rainforest (MH2) 250
+1 Mosswort Bridge (TDC) 379
+1 Nature's Claim (IMA) 177
+1 Nevinyrral's Disk (CMM) 965
+1 Nissa, Vastwood Seer / Nissa, Sage Animist (PIO) 187
+1 Nissa, Vital Force (KLD) 163
+1 Oblivion Stone (M3C) 303
+1 Pattern of Rebirth (UMA) 176
+1 Planewide Celebration (WAR) 172
+1 Prismatic Vista (MH1) 244
+1 Prizefight (SNC) 154
+1 Rancor (PIP) 205
+1 Return to Nature (MID) 195
+1 Scythecat Cub (J25) 24
+1 Season of Growth (PLST) M20-191
+1 Snake Umbra (UMA) 182
+1 Sol Ring (MKC) 237
+1 Survival of the Fittest (VMA) 234
+1 Sylvan Library (DMR) 179
+1 Titania's Song (PRM) 78860
+1 Ulvenwald Tracker (MM3) 144
+1 Unnatural Restoration (ONE) 191
+1 Verdant Catacombs (MH2) 260
+1 Vivien Reid (FDN) 361
+1 Wildborn Preserver (FDN) 650
+1 Windswept Heath (MH3) 235
+1 Windswift Slice (LTC) 45
+1 Wooded Foothills (MH3) 236
+1 Worldly Tutor (DMR) 185
