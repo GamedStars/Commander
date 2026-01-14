@@ -20,6 +20,10 @@
 .rightPane {
     background-color: blue;
     max-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .leftPane {
@@ -39,4 +43,39 @@
     grid-template-rows: 7fr 1fr;
     max-height: 100vh;
 }
+
+.deckContainer {
+    background-color: red;
+    contain: size;
+    width:60%;
+    margin-top: 30vh;
+}
+
+.deckContainer img {
+    width:100%;
+    height:auto;
+}
+
+.deckMenu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 15%;
+    z-index: 1000;
+}
+
+.deckMenu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.deckMenu button {
+    background-color: #bbb;
+    display: block;
+    width: 100%;
+    padding: 5px;
+}
+
 

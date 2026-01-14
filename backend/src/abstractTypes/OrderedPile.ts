@@ -19,8 +19,26 @@ export default abstract class OrderedPile extends Pile {
     //EFFECTS: Shuffles the deck using Fisher-Yates algorithm.
     //MODIFIES: this.deckList
     public shuffle() : Card[] {
+        for (let i = this.pileList.length - 1; i >= 1; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [this.pileList[i], this.pileList[j]] = [this.pileList[j], this.pileList[i]];
+        }
         return this.pileList;
     };
+
+    public addCard(card : Card) : Card[] {
+        super.addCard(card);
+        this.TOP_STACK += 1;
+        return this.pileList;
+    }
+
+    protected removeCard(card: Card): Card[] {
+        if (super.removeCard(card).length === 0) {
+            return [];
+        }
+        this.TOP_STACK -=1;
+        return this.pileList;
+    }
 
     protected insertCard(card : Card, position : number) : Card[] {
         if (!(0 <= position && position <= this.TOP_STACK)) {
@@ -37,16 +55,30 @@ export default abstract class OrderedPile extends Pile {
         return [];
     };
 
-    //EFFECTS: removes the card from the 
-    protected playToOrderedPile(card : Card, pile : OrderedPile, position : number) {
+    //EFFECTS: removes mentioned card 
+    protected insertFoundCardTo(card : Card, pile : OrderedPile, position : number) {
+        if (this.TOP_STACK === 0) {
+            return;
+        }
         this.removeCard(card);
         pile.insertCard(card, position);
-        this.TOP_STACK -= 1;
     }
 
-    protected playToUnorderedPile(card : Card, pile : UnorderedPile) {
+    //EFFECTS: Removes named card and then 
+    protected playFoundCardTo(card : Card, pile : Pile) {
+        if (this.TOP_STACK === 0) {
+            return;
+        }
         this.removeCard(card);
         pile.addCard(card);
-        this.TOP_STACK -= 1;
+    }
+
+    public drawTo(pile : Pile) {
+        if (this.TOP_STACK === 0) {
+            return;
+        }
+        const card : Card = this.pileList[this.TOP_STACK - 1];
+        this.playFoundCardTo(card, pile);
+
     }
 }

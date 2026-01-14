@@ -11,7 +11,7 @@ export default abstract class Pile {
     
     //MODIFIES: this
     //EFFECTS: Adds a card to the pileList. Then returns the pileList
-    public addCard(card : Card) : object {
+    public addCard(card : Card) : Card[] {
         this.pileList.push(card);
         return this.pileList;
     }
@@ -22,6 +22,8 @@ export default abstract class Pile {
         const index = this.pileList.indexOf(card);
         if (index > -1) { 
             this.pileList.splice(index, 1); 
+        } else {
+            return [];
         }
         return this.pileList;
     }

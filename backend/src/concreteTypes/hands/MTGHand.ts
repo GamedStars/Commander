@@ -7,5 +7,8 @@ import MTGCard from "../cards/MTGCard.ts";
 
 export default class MTGHand extends UnorderedPile {
         
+    constructor() {
+        super([]);
+    }
 
 }

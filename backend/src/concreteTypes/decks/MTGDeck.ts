@@ -4,7 +4,6 @@ import MTGCard from "../cards/MTGCard.ts";
 import MTGHand from "../hands/MTGHand.ts";
 import * as fs from 'fs';
 import { fileURLToPath } from 'url';
-import path from 'path';
 
 //Anything you want an MTGDeck to do should be defined here.
 
@@ -18,13 +17,6 @@ export default class MTGDeck extends OrderedPile {
             throw new Error("MTGDeck containing cards not of the MTGCard type");
         }
         this.TOP_STACK = this.pileList.length;
-    }
-
-    public draw(hand : MTGHand) : void {
-        if (this.TOP_STACK <= 0) {
-            throw new Error("Cannot draw with empty deck");
-        }
-        this.playToUnorderedPile(this.pileList[this.TOP_STACK], hand);
     }
 
     public initialize(filename : string) : void {
@@ -51,5 +43,6 @@ export default class MTGDeck extends OrderedPile {
                 }
             });
         }
+        this.shuffle();
     }
 }

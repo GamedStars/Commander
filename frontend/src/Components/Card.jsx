@@ -11,11 +11,6 @@ export default function Card(props) {
         const url = "https://api.scryfall.com/cards/" + set + "/" + id;
         const response = await fetch(url);
         const returnedJSON = await response.json();
-
-        const xx = 'http://localhost:4000/api';
-        const ss = await fetch(xx, {
-            method: "GET",
-        });
         
         return(returnedJSON.image_uris.png);
     }
